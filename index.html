@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Waidmannsheil</title>
+<meta name="claude:search" content="Ein lustiger 3D-Jagdsimulator in den Alpen zum Spielen im Browser, gemacht für iPhone und iPad. Man sitzt am Hochsitz, zielt durchs Zielfernrohr und erledigt 20 Aufträge vom Oberförster, dazu freie Pirsch, Schießstand und Trophäenbuch. Deutsches Jagdspiel, Sniper-Spiel, Moorhuhn-ähnlicher Humor.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Waidmannsheil"><meta name="theme-color" content="#0F160E">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon180.png"><link rel="icon" href="icon192.png">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#0F160E;color:#F6EBD2;font:17px/1.5 system-ui,sans-serif;overscroll-behavior:none;position:fixed;inset:0;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+#bild{position:absolute;left:0;top:0;transform-origin:0 0;touch-action:none;display:block}
+#rand{position:absolute;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#info{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:8px;padding:24px;background:#1B271A}#info[hidden]{display:none}
+#info h1{margin:0;color:#E9B044;font-size:40px;line-height:1.05}#info p{margin:0;max-width:60ch}#info.fehler{-webkit-user-select:text;user-select:text}
+</style></head><body>
+<canvas id="bild"></canvas><div id="rand"></div><div id="info"><h1>Waidmannsheil</h1><p>Der Dackel holt die Patronen ...</p></div>
+<script src="fflate.js"></script><script src="daten.js"></script><script src="laufzeit.js"></script><script src="spiel.js"></script><script src="start.js"></script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
+</body></html>

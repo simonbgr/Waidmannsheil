@@ -1,0 +1,7 @@
+Waidmannsheil fuer iPhone und iPad
+
+1. Alle Dateien dieses Ordners auf einen Webserver mit HTTPS legen (eigener Server, NAS, GitHub Pages ...).
+2. Adresse am iPhone in Safari oeffnen.
+3. Teilen-Knopf, dann "Zum Home-Bildschirm". Danach startet es im Vollbild und laeuft auch offline.
+
+Voraussetzung: iOS 15 oder neuer. Direktes Oeffnen der index.html aus der Dateien-App funktioniert nicht.
